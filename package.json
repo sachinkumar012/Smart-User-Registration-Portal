@@ -1,0 +1,17 @@
+{
+  "name": "smart-user-registration-portal",
+  "version": "1.0.0",
+  "description": "Modern Intelligent Registration System with Cypress automation and optional backend.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "cypress": "^13.6.6"
+  }
+}
